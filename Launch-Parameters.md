@@ -13,6 +13,8 @@ OBS Studio supports the following launch parameters for automation and portable 
 | `--collection "name"` | Start with given scene collection. |
 | `--profile "name"`    | Start with given profile. |
 | `--scene "name"`      | Start with given scene. |
+| `--custom-vbitrate <int>`  | Set specific video-bitrate. |
+| `--custom-abitrate <int>`  | Set specific audio-bitrate. |
 | `--custom-stream-server <string>`  | Override the server for streaming. |
 | `--custom-stream-key <string>`     | Override the key for streaming. |
 | `--studio-mode`         | Start with Studio Mode active. |
