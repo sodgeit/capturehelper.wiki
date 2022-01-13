@@ -28,5 +28,7 @@ OBS Studio supports the following launch parameters for automation and portable 
 | `--disable-updater`     | Disable built-in updater (Windows/macOS only). |
 | `--allow-opengl`        | Allow OpenGL renderer on Windows. |
 | `--disable-missing-files-check` | Disable missing file check dialog on startup. |
+| `--disable-logfile` | Disable writing of logfile. |
+| `--disable-profilerfile` | Disable writing of profilerfile. |
 
 \* = Not available on Windows
