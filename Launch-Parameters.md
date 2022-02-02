@@ -20,6 +20,7 @@ OBS Studio supports the following launch parameters for automation and portable 
 | `--studio-mode`         | Start with Studio Mode active. |
 | `--minimize-to-tray`    | Start minimized to system tray. |
 | `--hide-trayicon`    | Do not show the system trayicon. |
+| `--close-after-streaming`    | Close the program after streaming. |
 | `--portable`, `-p`      | Use portable mode. |
 | `--multi`, `-m`         | Don't warn when launching multiple instances. |
 | `--always-on-top`       | Start in 'always on top' mode. |
